@@ -10,7 +10,7 @@ date: Last Modified
 # A boat; yours truly
 ![a crude drawing of a rabbit in a boat, done by me, many years ago.](/.images/about/boat.png)<br/>
 [Hellote](https://www.hrwiki.org/w/index.php?title=File:HELLOTE.PNG), I'm Shiloh, full name Shiloh <span class="tooltip" title="Yes, really. What are you going to do about it; cry? Piss your pants, maybe?">Ralsei</span> Kershaw; cute name, right? Right? You better say yes.<br/>
-I'm 23 years old (as of writing this version of this page), and I live in the Miami Valley region of the United States.<br/>
+I'm 24 years old (as of writing this version of this page), and I live in the Miami Valley region of the United States.<br/>
 I've lived here all my life, with family ancestry in Wales and Ireland (and maybe Germany?),<br/>
 and I currently only speak proficient English (mostly British/Commonwealth English (en-GB).)<br/>
 I'm [librafluid](https://en.pronouns.page/terminology?filter=librafluid) and [autochorissexual](https://en.pronouns.page/terminology?filter=autochorissexual), and I use they/them/their pronouns unless I know you better (don't ask questions.)<br/>
